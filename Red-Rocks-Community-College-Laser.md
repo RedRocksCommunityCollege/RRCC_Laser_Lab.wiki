@@ -7,7 +7,7 @@
 * https://openbuilds.com/
 * http://www.lightobject.com/
 * https://www.homedepot.com/
-* https://www.homedepot.com/
+* https://www.amazon.com/
  
 The parts list can be found here: [Parts List](https://github.com/RedRocksCommunityCollege/RRCC_Laser_Lab/tree/master/Parts%20List). We have included both an Excel and .csv file for both the gantry and laser parts list. 
 
