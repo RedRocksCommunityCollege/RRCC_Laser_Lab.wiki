@@ -13,6 +13,6 @@ The parts list can be found here: [Parts List](https://github.com/RedRocksCommun
 
 The image files can be found here: [Laser build pictures](https://github.com/RedRocksCommunityCollege/RRCC_Laser_Lab/tree/master/Laser%20Build%20Pictures/Laser%20Build). The images have a basic description in the file name.
 
-
+The project timeline and To Do can be found here: [Timeline and ToDo](https://github.com/RedRocksCommunityCollege/RRCC_Laser_Lab/projects)
 
 
