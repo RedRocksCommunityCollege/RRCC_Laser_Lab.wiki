@@ -17,7 +17,8 @@ The project timeline and To Do can be found here: [Timeline and ToDo](https://gi
 
 * Bug is software related issue (Eg make a wiki, Work on GitHub, add files...)
 * Enhancement is for physical modifications to the Laser cutter.
-*   
+* Question is for elements that need leadership approval. 
+
 
 
 
